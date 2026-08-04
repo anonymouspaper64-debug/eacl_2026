@@ -1,0 +1,6 @@
+numpy>=1.26
+openai>=1.86.0
+safetensors>=0.4
+scipy>=1.12
+torch>=2.2
+transformers>=4.45
